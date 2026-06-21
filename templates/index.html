@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>William Go's 72nd Birthday Celebration</title>
+  <meta name="description" content="Join us in celebrating 72 wonderful years of William Go on July 26, 2026 at Margarita's Place, Santa Cruz, Laguna." />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="William Go's 72nd Birthday Celebration" />
+  <meta property="og:description" content="Join us in celebrating 72 wonderful years of William Go on July 26, 2026 at Margarita's Place, Santa Cruz, Laguna." />
+  <meta property="og:image"       content="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&q=80" />
+  <meta property="og:url"         content="" />
+  <meta name="twitter:card"       content="summary_large_image" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+<!-- ENVELOPE INTRO -->
+<div id="envelope-screen">
+  <div id="envelope">
+    <div class="env-flap" id="env-flap"></div>
+    <div class="env-body">
+      <div class="env-seal" id="env-seal">✦</div>
+    </div>
+    <div class="env-letter" id="env-letter">
+      <p class="env-letter-sub">You are invited to</p>
+      <p class="env-letter-name">William Go's</p>
+      <p class="env-letter-age">72nd Birthday</p>
+      <p class="env-letter-date">July 26, 2026</p>
+    </div>
+  </div>
+  <button id="open-envelope-btn">✦ Open Invitation ✦</button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#welcome">Welcome</a>
+  <a href="#details">Details</a>
+  <a href="#countdown">Countdown</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#rsvp">RSVP</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-badge">A Celebration of Life &amp; Legacy</div>
+  <p class="hero-sub">Celebrating 72 Wonderful Years</p>
+  <h1 class="hero-name">William Go</h1>
+  <div class="hero-date">July 26, 2026</div>
+  <div class="hero-divider"></div>
+  <div class="hero-scroll"><span>↓</span>Scroll</div>
+</section>
+
+<!-- WELCOME -->
+<section id="welcome">
+  <div class="section-inner">
+    <p class="section-label reveal">A Special Invitation</p>
+    <h2 class="section-title reveal">You Are Warmly Invited</h2>
+    <div class="gold-line reveal"></div>
+    <p class="welcome-text reveal">
+      With gratitude and joy, we invite you to join us in celebrating the 72nd Birthday of William Go.
+      Your presence will make this special occasion even more meaningful.
+    </p>
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section id="details">
+  <div class="section-inner">
+    <p class="section-label reveal">Event Information</p>
+    <h2 class="section-title reveal">Celebration Details</h2>
+    <div class="gold-line reveal"></div>
+
+    <div class="details-grid">
+      <div class="detail-card reveal">
+        <div class="detail-icon">&#10022;</div>
+        <div class="detail-label">Occasion</div>
+        <div class="detail-value">72nd Birthday Celebration</div>
+      </div>
+      <div class="detail-card reveal">
+        <div class="detail-icon">&#10022;</div>
+        <div class="detail-label">Celebrant</div>
+        <div class="detail-value">William Go</div>
+      </div>
+      <div class="detail-card reveal">
+        <div class="detail-icon">&#10022;</div>
+        <div class="detail-label">Date</div>
+        <div class="detail-value">July 26, 2026</div>
+      </div>
+      <div class="detail-card reveal">
+        <div class="detail-icon">&#10022;</div>
+        <div class="detail-label">Time</div>
+        <div class="detail-value">5:00 PM onwards</div>
+      </div>
+      <div class="detail-card reveal">
+        <div class="detail-icon">&#10022;</div>
+        <div class="detail-label">Venue</div>
+        <div class="detail-value">Margarita's Place<br><small style="font-size:0.85rem;color:var(--ivory-dark)">Road 3 Atdramm Village,<br>Santa Cruz, Laguna 4009</small></div>
+      </div>
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://maps.google.com/maps?q=14.2757007,121.403154&z=19&output=embed"
+        allowfullscreen loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Margarita's Place Venue Map">
+      </iframe>
+    </div>
+    <div style="text-align:center" class="reveal">
+      <a class="map-btn"
+         href="https://www.google.com/maps/dir//Margarita's+Place,+Road+3+Atdramm,+Village,+Santa+Cruz,+4009+Laguna/@14.2754848,121.4027039,20z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x3397e37a2d2ca729:0x44f72ee3c4f6e9ac!2m2!1d121.403154!2d14.2757007"
+         target="_blank" rel="noopener">
+        Get Directions to Venue
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="countdown">
+  <div class="section-inner">
+    <p class="section-label reveal">Time Remaining</p>
+    <h2 class="section-title reveal">Counting Down to the Celebration</h2>
+    <div class="gold-line reveal"></div>
+    <div class="countdown-grid reveal">
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-days">00</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-hours">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-mins">00</span>
+        <span class="countdown-label">Minutes</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-secs">00</span>
+        <span class="countdown-label">Seconds</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <p class="section-label reveal">Memories</p>
+    <h2 class="section-title reveal">A Life Well Celebrated</h2>
+    <div class="gold-line reveal"></div>
+    <div class="gallery-grid reveal">
+      {% set photos = [
+        (url_for('static', filename='images/1.jpeg'), 'Photo 1'),
+        (url_for('static', filename='images/2.jpeg'), 'Photo 2'),
+        (url_for('static', filename='images/3.jpeg'), 'Photo 3'),
+        (url_for('static', filename='images/4.jpeg'), 'Photo 4'),
+        (url_for('static', filename='images/5.jpeg'), 'Photo 5'),
+        (url_for('static', filename='images/6.jpeg'), 'Photo 6')
+      ] %}
+      {% for src, alt in photos %}
+      <div class="gallery-item">
+        <img src="{{ src }}" alt="{{ alt }}" loading="lazy" />
+        <div class="gallery-overlay">&#8853;</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lb-close">✕</button>
+  <img src="" alt="Gallery" id="lb-img" />
+</div>
+
+<!-- RSVP -->
+<section id="rsvp">
+  <div class="section-inner">
+    <p class="section-label reveal">Join Us</p>
+    <h2 class="section-title reveal">Kindly Confirm Your Attendance</h2>
+    <div class="gold-line reveal"></div>
+
+    <div class="rsvp-contact reveal">
+      <a href="tel:09350275956">09350275956</a>
+      <a href="mailto:winstongo0222@gmail.com">winstongo0222@gmail.com</a>
+      <a href="https://www.facebook.com/winston.go.549/" target="_blank" rel="noopener">Winston Go on Facebook</a>
+    </div>
+
+    <div class="rsvp-form reveal">
+      <form id="rsvp-form" autocomplete="off">
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="contact">Contact Number *</label>
+          <input type="tel" id="contact" name="contact" placeholder="e.g. 09XXXXXXXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests" placeholder="Including yourself" min="1" max="20" />
+        </div>
+        <div class="form-group">
+          <label for="attending">Will You Attend? *</label>
+          <select id="attending" name="attending" required>
+            <option value="" disabled selected>— Please select —</option>
+            <option value="Yes, I will attend">Yes, I will attend</option>
+            <option value="No, I cannot attend">No, I cannot attend</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Special Message</label>
+          <textarea id="message" name="message" placeholder="Share a birthday wish or note…"></textarea>
+        </div>
+        <p id="rsvp-error" style="color:#e07070;font-size:0.85rem;margin-bottom:12px;text-align:center"></p>
+        <button type="submit" class="submit-btn">Send RSVP</button>
+      </form>
+
+      <div class="rsvp-success" id="rsvp-success">
+        <div class="check">&#10022;</div>
+        <p>Thank you for your RSVP.<br>We look forward to celebrating this special milestone with you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-text">With Love and Gratitude,<br>The Go Family</p>
+  <p class="footer-copy">© 2026 William Go's 72nd Birthday Celebration</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
